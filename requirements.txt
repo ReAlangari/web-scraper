@@ -1,0 +1,8 @@
+# Create requirements.txt
+echo "beautifulsoup4==4.12.2" > requirements.txt
+echo "httpx==0.25.1" >> requirements.txt
+echo "pandas==2.1.4" >> requirements.txt
+echo "lxml==4.9.3" >> requirements.txt
+
+# Install from requirements.txt
+uv pip install -r requirements.txt
